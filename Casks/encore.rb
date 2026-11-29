@@ -1,6 +1,6 @@
 cask "encore" do
-  version "1.3"
-  sha256 "f8e710594f13a1dadd93fe3b6f3b6abb9e42d13af0b410ec020b4729f543f561"
+  version "1.3.1"
+  sha256 "bb1378c8eb8efb266522f5afb5d8855d560b310250bf83a6564a56691653e0c8"
 
   url "https://updates.abdeen.industries/encore/Encore-#{version}.dmg"
   name "Encore"
