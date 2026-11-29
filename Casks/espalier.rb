@@ -1,6 +1,6 @@
 cask "espalier" do
-  version "1.7.5"
-  sha256 "8165204c0aaef1008e6d82e883dc60c502f915bafe20ee6ce1d2ce4ddc925501"
+  version "1.7.6"
+  sha256 "fe216b5f5ba45ff3caa6892e8a22f682c7c37af2308af74011e694cb1fa76ba3"
 
   url "https://updates.abdeen.industries/espalier/Espalier-#{version}.dmg"
   name "Espalier"
