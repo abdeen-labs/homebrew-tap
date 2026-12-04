@@ -5,7 +5,7 @@ cask "encore" do
   url "https://updates.abdeen.industries/encore/Encore-#{version}.dmg"
   name "Encore"
   desc "Local voice AI: text to speech, voice cloning and transcription"
-  homepage "https://github.com/abdeen-labs/encore"
+  homepage "https://encore.abdeen.dev/"
 
   livecheck do
     url "https://updates.abdeen.industries/encore/appcast.xml"

@@ -6,7 +6,7 @@ cask "frost" do
       verified: "github.com/abdeen-labs/frost/"
   name "Frost"
   desc "Menu bar app that blocks keyboard, mouse and trackpad input"
-  homepage "https://abdeen.dev/frost"
+  homepage "https://frost.abdeen.dev/"
 
   livecheck do
     url "https://updates.abdeen.industries/frost/appcast.xml"
