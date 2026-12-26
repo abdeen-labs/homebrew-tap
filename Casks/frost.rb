@@ -1,6 +1,6 @@
 cask "frost" do
-  version "2.2.3"
-  sha256 "0d3f7f682a69d742b273a343b671b971a5945db638999ffd74ec003e36c4ef6e"
+  version "2.2.4"
+  sha256 "31ef6df5e4a8b8500086af9e52903d7d16d34a8f3815952b4325d3d63762df38"
 
   url "https://github.com/abdeen-labs/frost/releases/download/v#{version}/Frost-#{version}.dmg",
       verified: "github.com/abdeen-labs/frost/"
