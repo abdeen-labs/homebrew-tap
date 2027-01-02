@@ -1,6 +1,6 @@
 cask "daze" do
-  version "1.1"
-  sha256 "b846a3f6dfc158d2f9929e6defe8cc732c5e1a5599b5fc08293bb0e4abac2df7"
+  version "1.2"
+  sha256 "3b686777029c383f483305a595d1fdacc017ac0c627864bbcd271dca70718c4d"
 
   url "https://updates.abdeen.industries/daze/Daze-#{version}.dmg"
   name "Daze"
